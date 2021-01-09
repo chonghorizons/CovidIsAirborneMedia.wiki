@@ -1,0 +1,21 @@
+# Welcome to the CovidIsAirborneMedia wiki!
+This is mostly for Howard to track and share any #CovidIsAirborne media images
+
+Favorites recently
+
+
+## Images
+* ![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
+* ![Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
+* ![#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
+
+## Video
+** Note: if it's a youtube video, you can link to the image preview. See https://stackoverflow.com/questions/2068344/how-do-i-get-a-youtube-video-thumbnail-from-the-youtube-api or the first item. __ If you don't know, just put the link here and someone will do it for you later__
+
+* ![https://www.youtube.com/watch?v=ese2x4_3UfE](https://img.youtube.com/vi/ese2x4_3UfE/default.jpg)
+
+## Twitter Accounts / Posts
+* https://twitter.com/ViralHelmets
+
+## Facebook Accounts / Posts
+
