@@ -7,6 +7,10 @@ Favorites recently.
 
 ***
 
+### Another list of resources:
+https://docs.google.com/spreadsheets/d/1-l78z-rSodmSfsfChv7d_tubb6d1Zxst-d7YI4HZp4g/edit#gid=2068945447&range=B1
+From huffman lab. It's read-only though.
+
 ## Images
 
 * ![](https://pbs.twimg.com/media/Em_VVLpUwAAzDp-?format=jpg&name=small) CO2 measures are a good proxy for how well ventilated a place is, and how much virus has built up.  https://twitter.com/jljcolorado/status/1328515572187873280/photo/1
