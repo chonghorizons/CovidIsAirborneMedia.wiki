@@ -9,7 +9,8 @@ Favorites recently.
 
 ## Images
 
-* ![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
+* ![](https://pbs.twimg.com/media/Em_VVLpUwAAzDp-?format=jpg&name=medium) CO2 measures are a good proxy for how well ventilated a place is, and how much virus has built up.  https://twitter.com/jljcolorado/status/1328515572187873280/photo/1
+![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
 * [Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
 * [#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
 * New Zealand Images: Face - Space - Replace https://twitter.com/BarryHunt008/status/1347746287291150336?s=20
