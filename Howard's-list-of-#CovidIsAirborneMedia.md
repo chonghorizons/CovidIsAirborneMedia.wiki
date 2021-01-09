@@ -2,12 +2,13 @@
 This is mostly for Howard to track and share any #CovidIsAirborne media images.
 You can edit this directly by hitting Edit (above right?)
 
-Favorites recently
+Favorites recently.
 
 
 ***
 
 ## Images
+
 * ![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
 * [Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
 * [#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
@@ -15,6 +16,8 @@ Favorites recently
 * ![WeAddCovid](https://pbs.twimg.com/media/Eqv6944W8AAG3FA?format=jpg&name=medium) Adds covid smoke.
 * ![Masks Air Distance](https://pbs.twimg.com/media/EqytVsEUUAEuE8C?format=jpg&name=360x360)
 * ![](https://pbs.twimg.com/media/EqyGJE4VoAApCVB?format=png&name=360x360)
+* ![](https://pbs.twimg.com/media/ErQ6fQwU0AAlqZC?format=jpg&name=small)
+* ![](https://pbs.twimg.com/media/ErQ0IdjVoAEQVik?format=jpg&name=small)
 * next item
 
 
