@@ -10,7 +10,7 @@ Favorites recently
 * ![Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
 * ![#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
 * New Zealand Images: Face - Space - Replace https://twitter.com/BarryHunt008/status/1347746287291150336?s=20
-* [WeAddCovid](https://pbs.twimg.com/media/Eqv6944W8AAG3FA?format=jpg&name=medium) Adds covid smoke.
+* ![WeAddCovid](https://pbs.twimg.com/media/Eqv6944W8AAG3FA?format=jpg&name=medium) Adds covid smoke.
 * next item
 
 
