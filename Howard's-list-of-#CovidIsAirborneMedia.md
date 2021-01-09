@@ -5,21 +5,30 @@ You can edit this directly by hitting Edit (above right?)
 Favorites recently
 
 
+***
+
 ## Images
 * ![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
-* ![Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
-* ![#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
+* [Six things for essential workers](https://miro.medium.com/max/482/1*N6K9hhXfP_t27mV4zaga_A.png)
+* [#SweetNLowMaskTest](https://miro.medium.com/max/700/1*Bvmtjlp03lWeljKoGpC9Dg.png)
 * New Zealand Images: Face - Space - Replace https://twitter.com/BarryHunt008/status/1347746287291150336?s=20
 * ![WeAddCovid](https://pbs.twimg.com/media/Eqv6944W8AAG3FA?format=jpg&name=medium) Adds covid smoke.
+* ![Masks Air Distance](https://pbs.twimg.com/media/EqytVsEUUAEuE8C?format=jpg&name=360x360)
+* ![](https://pbs.twimg.com/media/EqyGJE4VoAApCVB?format=png&name=360x360)
 * next item
 
+
+***
 
 ## Video
 ** Note: if it's a youtube video, you can link to the image preview. See https://stackoverflow.com/questions/2068344/how-do-i-get-a-youtube-video-thumbnail-from-the-youtube-api or the first item. __ If you don't know, just put the link here and someone will do it for you later__
 
 * ![https://www.youtube.com/watch?v=ese2x4_3UfE](https://img.youtube.com/vi/ese2x4_3UfE/default.jpg)
-* ![https://youtu.be/AGQYlrXzVJQ](https://img.youtube.com/vi/AGQYlrXzVJQ/default.jpg) https://twitter.com/mdc_martinus/status/1347518044868849669/photo/1 
+* ![https://youtu.be/AGQYlrXzVJQ](https://img.youtube.com/vi/AGQYlrXzVJQ/default.jpg) https://twitter.com/mdc_martinus/status/1347518044868849669/photo/1   https://youtu.be/AGQYlrXzVJQ   Explainer video, mostly for sciency types. Not too technical, but not quick/engaging.
 * next item
+
+
+***
 
 
 ## Twitter Accounts / Posts
