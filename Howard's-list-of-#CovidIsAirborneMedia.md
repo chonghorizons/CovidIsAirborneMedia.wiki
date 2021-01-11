@@ -35,6 +35,7 @@ From huffman lab. It's read-only though.
 
 * ![https://www.youtube.com/watch?v=ese2x4_3UfE](https://img.youtube.com/vi/ese2x4_3UfE/default.jpg)
 * ![https://youtu.be/AGQYlrXzVJQ](https://img.youtube.com/vi/AGQYlrXzVJQ/default.jpg) https://twitter.com/mdc_martinus/status/1347518044868849669/photo/1   https://youtu.be/AGQYlrXzVJQ   Explainer video, mostly for sciency types. Not too technical, but not quick/engaging.
+* https://www.cnn.com/videos/health/2021/01/08/covid-19-safety-guidelines-update-orig-ff.cnn  Great video with good graphics on spread. I'm not sure where the 10 foot rule comes in.
 * next item
 
 
