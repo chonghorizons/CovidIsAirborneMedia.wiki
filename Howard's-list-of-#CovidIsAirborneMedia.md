@@ -28,6 +28,7 @@ From huffman lab. It's read-only though.
 * CovidStraightTalk.org has lots of images. like: https://imgur.com/unFSi69
 * CDC also has a bunch of infographics. 
   * [link to google search](https://www.google.com/search?sxsrf=ALeKk01fx2NscC7fGQZQxzJpOmgITg_oTA%3A1610567838912&ei=nlD_X8ehN_TR0PEPyJqrmAM&q=cdc+inforgraphic+covid&oq=cdc+inforgraphic+covid&gs_lcp=CgZwc3ktYWIQAzIHCAAQyQMQDTIGCAAQFhAeMggIABAIEA0QHjIICAAQCBANEB4yCAgAEAgQDRAeOgQIABBHOgQIABANOggIABAWEAoQHlDoFVjPGmC2G2gAcAF4AIABkwKIAbQHkgEFMC4xLjOYAQCgAQGqAQdnd3Mtd2l6yAEGwAEB&sclient=psy-ab&ved=0ahUKEwjH6LLf2JnuAhX0KDQIHUjNCjMQ4dUDCA0&uact=5)
+* Slideshow with many images: https://drive.google.com/file/d/1sao_SOF3p6_QkPQHBZxXUfNgOijYUWdW/view
 * next item
 
 
