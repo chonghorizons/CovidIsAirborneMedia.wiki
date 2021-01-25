@@ -13,6 +13,7 @@ From huffman lab. It's read-only though.
 
 ## Images
 
+* ![](https://pbs.twimg.com/media/Eq6-pVtWMAc5fKG?format=jpg&name=360x360) 
 * ![](https://pbs.twimg.com/media/Em_VVLpUwAAzDp-?format=jpg&name=small) CO2 measures are a good proxy for how well ventilated a place is, and how much virus has built up.  https://twitter.com/jljcolorado/status/1328515572187873280/photo/1
 * ![Face Space Replace, I think Australia?](https://pbs.twimg.com/media/ErJ6YkZXYAAKWn5?format=jpg&name=small) https://twitter.com/DRTomlinsonEP/status/1347273806193295362/photo/1 
 * ![1 hour rule](https://pbs.twimg.com/media/Eq298QwVkAQcP6D?format=jpg&name=small)
