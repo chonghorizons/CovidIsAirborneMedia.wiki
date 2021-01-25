@@ -13,6 +13,7 @@ From huffman lab. It's read-only though.
 
 ## Images
 
+* ![](https://pbs.twimg.com/media/Ern9PE7XcAEIpuq?format=jpg&name=small) from https://twitter.com/ViralHelmets/status/1350511322438402048?s=20
 * ![](https://pbs.twimg.com/media/Eq6-pVtWMAc5fKG?format=jpg&name=360x360) 
 * ![](https://pbs.twimg.com/media/Eq6-pVDXAA4ucUs?format=png&name=360x360) Overlapping pods, LA graphic https://twitter.com/lapublichealth/status/1346222958000418817?s=20
 * ![](https://pbs.twimg.com/media/Em_VVLpUwAAzDp-?format=jpg&name=small) CO2 measures are a good proxy for how well ventilated a place is, and how much virus has built up.  https://twitter.com/jljcolorado/status/1328515572187873280/photo/1
